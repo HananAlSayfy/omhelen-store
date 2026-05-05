@@ -14,5 +14,5 @@
 ![Pop Code](screenshots/code_navigation_pop.png)
 ### 2. التفاعل (Feedback)
 * **SnackBar:** كود برمجة شريط التنبيه باللون البني الغامق.
-
+![SnackBar Code](screenshots/code_snackbar_logic.png)
  تطبيق متجر مخاور إلكتروني باستخدام فلاتر
